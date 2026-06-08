@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background: #060b14;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #060b14; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.recharts-tooltip-wrapper { outline: none; }
+
+@media print {
+  header, button, nav { display: none !important; }
+  main { background: #060b14 !important; }
+}
