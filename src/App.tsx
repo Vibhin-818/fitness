@@ -316,7 +316,7 @@ const bodyFat = (p: Profile) => {
 
 // ─── Equipment SVG illustrations ───────────────────────────────────────────
 function EquipmentSVG({ icon }: { icon: string }) {
-  const svgs: Record<string, JSX.Element> = {
+  const svgs: Record<string, React.ReactElement> = {
     barbell: (
       <svg viewBox="0 0 280 140" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect width="280" height="140" rx="12" fill="#0d1520"/>
